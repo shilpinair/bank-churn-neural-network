@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+*.h5
+*.keras
+# Original course data file with identifier columns - never commit
+data/bank-1.csv
